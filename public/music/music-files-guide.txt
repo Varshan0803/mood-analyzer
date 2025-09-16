@@ -1,0 +1,67 @@
+MOODVIBE JOURNAL - MUSIC FILES SETUP GUIDE
+==========================================
+
+TO ADD MUSIC TO YOUR MOOD APP:
+
+1. Place your MP3 files in this folder (/public/music/) with these exact names:
+
+   📁 Required Files:
+   - happy-mood.mp3       (😊 Happy mood music)
+   - calm-mood.mp3        (😌 Calm, relaxing music)
+   - energetic-mood.mp3   (⚡ High-energy music)
+   - sad-mood.mp3         (😔 Melancholic, soothing music)
+   - angry-mood.mp3       (😤 Intense, cathartic music)  
+   - thoughtful-mood.mp3  (💭 Contemplative music)
+
+2. File Requirements:
+   - Format: MP3 only
+   - Quality: 128kbps minimum (256kbps recommended)
+   - Duration: 3-5 minutes ideal (any length works)
+   - Volume: Please normalize audio levels
+
+3. Music Suggestions by Mood:
+
+   HAPPY MOOD (120-140 BPM):
+   - Upbeat, major keys
+   - Bright melodies
+   - Examples: Pop, Upbeat Indie, Happy Jazz
+
+   CALM MOOD (60-80 BPM):
+   - Ambient, acoustic instruments
+   - Gentle, flowing melodies
+   - Examples: Ambient, Lo-fi, Acoustic
+
+   ENERGETIC MOOD (140+ BPM):
+   - Driving rhythms, electronic elements
+   - High energy, motivating
+   - Examples: Electronic, Rock, Workout Music
+
+   SAD MOOD (60-80 BPM):
+   - Minor keys, piano/strings
+   - Melancholic but soothing
+   - Examples: Sad Piano, Indie Folk, Classical
+
+   ANGRY MOOD (Variable BPM):
+   - Heavy, intense sounds
+   - Cathartic release elements
+   - Examples: Heavy Rock, Industrial, Intense Classical
+
+   THOUGHTFUL MOOD (80-100 BPM):
+   - Minimalist arrangements
+   - Contemplative melodies
+   - Examples: Ambient, Neo-Classical, Instrumental
+
+4. How It Works:
+   - Music automatically plays based on selected mood
+   - Users can control playback with the music player
+   - Volume control and progress bar included
+   - Files are loaded from this public/music/ directory
+
+5. Testing:
+   - After adding files, refresh your app
+   - Select a mood and the corresponding music should play
+   - Check browser console for any loading errors
+
+IMPORTANT: The file names MUST match exactly (including .mp3 extension) for the music player to work properly.
+
+Enjoy your personalized mood music experience! 🎵

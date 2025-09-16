@@ -1,0 +1,161 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Minimalist Nature-Inspired Design System */
+
+@layer base {
+  :root {
+    /* Light Theme - Nature Inspired */
+    --background: 120 20% 98%;
+    --foreground: 120 10% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 120 10% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 120 10% 15%;
+
+    --primary: 120 40% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 120 15% 95%;
+    --secondary-foreground: 120 20% 25%;
+
+    --muted: 120 15% 96%;
+    --muted-foreground: 120 10% 50%;
+    --accent: 180 40% 90%;
+    --accent-foreground: 180 60% 25%;
+
+    --destructive: 0 75% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 120 20% 90%;
+    --input: 120 20% 94%;
+    --ring: 120 40% 50%;
+
+    /* Mood Color Palettes - Soft Pastels */
+    --happy-primary: 60 70% 75%;
+    --happy-secondary: 50 60% 85%;
+    --happy-accent: 70 50% 90%;
+
+    --calm-primary: 200 50% 70%;
+    --calm-secondary: 190 40% 80%;
+    --calm-accent: 180 30% 90%;
+
+    --energetic-primary: 300 60% 75%;
+    --energetic-secondary: 290 50% 80%;
+    --energetic-accent: 310 40% 85%;
+
+    --sad-primary: 220 30% 65%;
+    --sad-secondary: 210 25% 75%;
+    --sad-accent: 200 20% 85%;
+
+    --angry-primary: 0 60% 70%;
+    --angry-secondary: 10 50% 75%;
+    --angry-accent: 5 40% 80%;
+
+    --thoughtful-primary: 270 40% 70%;
+    --thoughtful-secondary: 260 30% 80%;
+    --thoughtful-accent: 280 20% 85%;
+
+    /* Mood Gradients - Vibrant */
+    --gradient-happy: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    --gradient-calm: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+    --gradient-energetic: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    --gradient-sad: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --gradient-angry: linear-gradient(135deg, #f85032 0%, #e73827 100%);
+    --gradient-thoughtful: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+
+    /* Shadows & Effects - Subtle */
+    --shadow-card: 0 4px 20px -4px rgba(0,0,0,0.1);
+    --shadow-sidebar: 2px 0 10px -2px rgba(0,0,0,0.1);
+
+    /* Animation Variables */
+    --transition-smooth: all 0.3s ease;
+    --transition-fast: all 0.2s ease;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 120 10% 15%;
+    --sidebar-primary: 120 40% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 120 15% 95%;
+    --sidebar-accent-foreground: 120 20% 25%;
+    --sidebar-border: 120 20% 90%;
+    --sidebar-ring: 120 40% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    overflow: hidden;
+    height: 100vh;
+  }
+}
+
+@layer components {
+  /* Mood Background - Soft Gradients */
+  .mood-bg-happy {
+    background: var(--gradient-happy);
+  }
+
+  .mood-bg-calm {
+    background: var(--gradient-calm);
+  }
+
+  .mood-bg-energetic {
+    background: var(--gradient-energetic);
+  }
+
+  .mood-bg-sad {
+    background: var(--gradient-sad);
+  }
+
+  .mood-bg-angry {
+    background: var(--gradient-angry);
+  }
+
+  .mood-bg-thoughtful {
+    background: var(--gradient-thoughtful);
+  }
+
+  /* Mood Cards - Clean Style */
+  .mood-card {
+    background: hsl(var(--card));
+    border: 1px solid hsl(var(--border));
+    box-shadow: var(--shadow-card);
+    border-radius: var(--radius);
+  }
+
+  /* Sidebar Styling */
+  .sidebar {
+    background: hsl(var(--sidebar-background));
+    border-right: 1px solid hsl(var(--sidebar-border));
+    box-shadow: var(--shadow-sidebar);
+  }
+
+  /* Music Player Styling */
+  .music-player {
+    background: hsl(var(--card));
+    border: 1px solid hsl(var(--border));
+    box-shadow: var(--shadow-card);
+    border-radius: var(--radius);
+    transition: var(--transition-fast);
+  }
+}
+
+@layer utilities {
+  /* Subtle Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .animate-fadeIn {
+    animation: fadeIn 0.5s ease-out;
+  }
+}
